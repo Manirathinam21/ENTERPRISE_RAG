@@ -41,5 +41,5 @@
    uv sync
    ```
 
-## Enterprise RAG Architecture
-(![Alt text](c:\Users\ASUS\Downloads\enterprise rag.png))
+## Enterprise RAG - Architecture
+<img width="1060" height="637" alt="enterprise rag" src="https://github.com/user-attachments/assets/9609f284-14c1-465c-9942-80be99740dba" />
