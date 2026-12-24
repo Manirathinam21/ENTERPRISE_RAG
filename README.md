@@ -40,3 +40,6 @@
    ```bash
    uv sync
    ```
+
+## Enterprise RAG Architecture
+(![Alt text](c:\Users\ASUS\Downloads\enterprise rag.png))
