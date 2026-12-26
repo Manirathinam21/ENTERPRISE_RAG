@@ -48,3 +48,4 @@ print(
     "Nova Response:",
     chat_response["output"]["message"]["content"][0]["text"]
 )
+
