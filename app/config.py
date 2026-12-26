@@ -3,7 +3,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     model_config= SettingsConfigDict(env_file=".env", extra='ignore')
-    aws_region:str='us-east-1'
+    aws_region:str='ap-south-1'
     aws_access_key_id:str=''
     aws_secret_access_key:str=''
     s3_bucket:str=''
@@ -24,5 +24,5 @@ class Settings(BaseSettings):
 
 # lru_cache decorator is used to cache the settings instance, so that it is reused from cache on every call instead calling config settings and reduce lattency.
 @lru_cache  
-def config() -> Settings:
+def settings() -> Settings:
     return Settings()
